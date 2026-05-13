@@ -1,0 +1,15 @@
+# Folder vendor (hasil composer)
+/vendor/
+
+# Data sensitif
+.env
+app/Config/Database.php
+
+# Folder sementara CodeIgniter
+writable/*
+!writable/index.html
+!writable/.htaccess
+
+# File sistem & log
+*.log
+.phpunit.result.cache
