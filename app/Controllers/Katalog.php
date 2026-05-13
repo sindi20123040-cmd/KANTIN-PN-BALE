@@ -18,7 +18,7 @@ class Katalog extends BaseController
         helper(['url', 'form']);
 
         // Konfigurasi Midtrans (Sandbox Mode)
-        Config::$serverKey = 'Mid-server-4QkvVnR6XVXrT4noCD3GP52h'; 
+        Config::$serverKey = env('midtrans.server.key');
         Config::$isProduction = false; 
         Config::$isSanitized = true;
         Config::$is3ds = true;
