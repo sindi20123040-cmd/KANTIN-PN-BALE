@@ -241,7 +241,7 @@ public function menu_simpan()
             $namaFoto = $foto->getRandomName(); // Buat nama random biar gak bentrok
             $foto->move(FCPATH . 'uploads/menu', $namaFoto); // Pindahkan ke folder uploads
         } else {
-            $namaFoto = 'default.jpg'; // Jika gagal/tidak upload, pakai default
+            $namaFoto = 'default.jpg'; 
         }
 
         // 3. Simpan ke database (Sekarang sudah ada kategori)

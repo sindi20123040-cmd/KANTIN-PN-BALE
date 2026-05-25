@@ -5,11 +5,20 @@
 .env
 app/Config/Database.php
 
-# Folder sementara CodeIgniter
+# Folder sementara CodeIgniter (Root)
 writable/*
 !writable/index.html
 !writable/.htaccess
 
-# File sistem & log
+# Folder sementara di dalam Public (Session)
+public/writable/session/*
+!public/writable/session/index.html
+!public/writable/session/.htaccess
+
+# KECUALIKAN folder uploads agar foto menu lokal tidak hilang, 
+# tapi abaikan file gambar di dalamnya jika tidak ingin di-push
+# public/uploads/* # File sistem & log
 *.log
 .phpunit.result.cache
+.DS_Store
+Thumbs.db
