@@ -282,4 +282,6 @@ public function laporan()
 
     return view('admin/laporan_v', $data);
 }
+
+
 }
